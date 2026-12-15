@@ -1,0 +1,471 @@
+[
+ {
+  "chapter": 1,
+  "no": 1,
+  "pdf": 36,
+  "printed": 34,
+  "question": "如何理解中国特色社会主义是党和人民取得的根本成就？"
+ },
+ {
+  "chapter": 1,
+  "no": 2,
+  "pdf": 36,
+  "printed": 34,
+  "question": "怎样认识我国发展新的历史方位？"
+ },
+ {
+  "chapter": 1,
+  "no": 3,
+  "pdf": 36,
+  "printed": 34,
+  "question": "为什么要坚定中国特色社会主义道路自信、理论自信、制度自信、文化自信？"
+ },
+ {
+  "chapter": 1,
+  "no": 4,
+  "pdf": 36,
+  "printed": 34,
+  "question": "如何把握统筹推进“五位一体”总体布局和协调推进“四个全面”战略布局的重要意义？"
+ },
+ {
+  "chapter": 2,
+  "no": 1,
+  "pdf": 57,
+  "printed": 55,
+  "question": "如何理解中国梦与个人梦的关系？"
+ },
+ {
+  "chapter": 2,
+  "no": 2,
+  "pdf": 57,
+  "printed": 55,
+  "question": "如何认识全面建成小康社会在我国社会主义现代化进程中的重大意义？"
+ },
+ {
+  "chapter": 2,
+  "no": 3,
+  "pdf": 57,
+  "printed": 55,
+  "question": "怎样理解中国式现代化的中国特色和本质要求？"
+ },
+ {
+  "chapter": 2,
+  "no": 4,
+  "pdf": 57,
+  "printed": 55,
+  "question": "为什么说中国式现代化创造了人类文明新形态？"
+ },
+ {
+  "chapter": 3,
+  "no": 1,
+  "pdf": 75,
+  "printed": 73,
+  "question": "如何认识中国最大的国情就是中国共产党的领导？"
+ },
+ {
+  "chapter": 3,
+  "no": 2,
+  "pdf": 75,
+  "printed": 73,
+  "question": "坚持党对一切工作的领导主要体现在哪些方面？"
+ },
+ {
+  "chapter": 3,
+  "no": 3,
+  "pdf": 75,
+  "printed": 73,
+  "question": "如何理解党中央集中统一领导是党的领导的最高原则？"
+ },
+ {
+  "chapter": 3,
+  "no": 4,
+  "pdf": 75,
+  "printed": 73,
+  "question": "为什么要健全党中央对重大工作的领导体制？"
+ },
+ {
+  "chapter": 4,
+  "no": 1,
+  "pdf": 92,
+  "printed": 90,
+  "question": "为什么说“党的根基在人民、血脉在人民、力量在人民”？"
+ },
+ {
+  "chapter": 4,
+  "no": 2,
+  "pdf": 92,
+  "printed": 90,
+  "question": "如何理解人民对美好生活的向往是党的奋斗目标？"
+ },
+ {
+  "chapter": 4,
+  "no": 3,
+  "pdf": 92,
+  "printed": 90,
+  "question": "如何理解“时代是出卷人，我们是答卷人，人民是阅卷人”？"
+ },
+ {
+  "chapter": 4,
+  "no": 4,
+  "pdf": 92,
+  "printed": 90,
+  "question": "为什么要推动全体人民共同富裕取得更为明显的实质性进展？"
+ },
+ {
+  "chapter": 5,
+  "no": 1,
+  "pdf": 113,
+  "printed": 111,
+  "question": "为什么说新时代全面深化改革开放是一场深刻革命？"
+ },
+ {
+  "chapter": 5,
+  "no": 2,
+  "pdf": 113,
+  "printed": 111,
+  "question": "如何理解全面深化改革总目标？"
+ },
+ {
+  "chapter": 5,
+  "no": 3,
+  "pdf": 113,
+  "printed": 111,
+  "question": "如何理解中国特色社会主义制度和国家治理体系的显著优势？"
+ },
+ {
+  "chapter": 5,
+  "no": 4,
+  "pdf": 113,
+  "printed": 111,
+  "question": "如何理解“中国开放的大门只会越开越大”？"
+ },
+ {
+  "chapter": 6,
+  "no": 1,
+  "pdf": 136,
+  "printed": 134,
+  "question": "如何理解以新发展理念引领高质量发展？"
+ },
+ {
+  "chapter": 6,
+  "no": 2,
+  "pdf": 136,
+  "printed": 134,
+  "question": "如何理解我国社会主义基本经济制度的新概括及其重大意义？"
+ },
+ {
+  "chapter": 6,
+  "no": 3,
+  "pdf": 136,
+  "printed": 134,
+  "question": "如何理解加快构建新发展格局的必然性？"
+ },
+ {
+  "chapter": 6,
+  "no": 4,
+  "pdf": 136,
+  "printed": 134,
+  "question": "如何认识建设现代化产业体系、全面推进乡村振兴、促进区域协调发展？"
+ },
+ {
+  "chapter": 7,
+  "no": 1,
+  "pdf": 158,
+  "printed": 156,
+  "question": "如何理解建设教育强国、科技强国、人才强国的内在一致性和相互支撑性？"
+ },
+ {
+  "chapter": 7,
+  "no": 2,
+  "pdf": 158,
+  "printed": 156,
+  "question": "如何理解教育在国家发展中的基础性先导性全局性地位？"
+ },
+ {
+  "chapter": 7,
+  "no": 3,
+  "pdf": 158,
+  "printed": 156,
+  "question": "如何理解实现高水平科技自立自强的重大意义？"
+ },
+ {
+  "chapter": 7,
+  "no": 4,
+  "pdf": 158,
+  "printed": 156,
+  "question": "怎样建设人才强国？"
+ },
+ {
+  "chapter": 8,
+  "no": 1,
+  "pdf": 183,
+  "printed": 181,
+  "question": "为什么我国不能搬来一座政治制度上的“飞来峰”？"
+ },
+ {
+  "chapter": 8,
+  "no": 2,
+  "pdf": 183,
+  "printed": 181,
+  "question": "怎样理解全过程人民民主是最广泛、最真实、最管用的民主？"
+ },
+ {
+  "chapter": 8,
+  "no": 3,
+  "pdf": 183,
+  "printed": 181,
+  "question": "如何健全人民当家作主的制度体系？"
+ },
+ {
+  "chapter": 8,
+  "no": 4,
+  "pdf": 183,
+  "printed": 181,
+  "question": "如何理解统一战线是凝聚人心、汇聚力量的强大法宝？"
+ },
+ {
+  "chapter": 9,
+  "no": 1,
+  "pdf": 201,
+  "printed": 199,
+  "question": "为什么说全面依法治国是国家治理的一场深刻革命？"
+ },
+ {
+  "chapter": 9,
+  "no": 2,
+  "pdf": 201,
+  "printed": 199,
+  "question": "如何理解中国特色社会主义法治道路是全面依法治国的唯一正确道路？"
+ },
+ {
+  "chapter": 9,
+  "no": 3,
+  "pdf": 201,
+  "printed": 199,
+  "question": "如何建设和完善中国特色社会主义法治体系？"
+ },
+ {
+  "chapter": 9,
+  "no": 4,
+  "pdf": 201,
+  "printed": 199,
+  "question": "怎样建设更高水平的法治中国？"
+ },
+ {
+  "chapter": 10,
+  "no": 1,
+  "pdf": 225,
+  "printed": 223,
+  "question": "为什么说文化自信是一个国家、一个民族发展中最基本、最深沉、最持久的力量？"
+ },
+ {
+  "chapter": 10,
+  "no": 2,
+  "pdf": 225,
+  "printed": 223,
+  "question": "如何理解意识形态工作是为国家立心、为民族立魂的工作？"
+ },
+ {
+  "chapter": 10,
+  "no": 3,
+  "pdf": 225,
+  "printed": 223,
+  "question": "如何理解以伟大建党精神为源头的中国共产党人精神谱系是中华民族的宝贵精神财富？"
+ },
+ {
+  "chapter": 10,
+  "no": 4,
+  "pdf": 225,
+  "printed": 223,
+  "question": "如何推动中华优秀传统文化创造性转化、创新性发展？"
+ },
+ {
+  "chapter": 10,
+  "no": 5,
+  "pdf": 225,
+  "printed": 223,
+  "question": "为什么要像爱惜自己的生命一样保护好文化遗产？"
+ },
+ {
+  "chapter": 11,
+  "no": 1,
+  "pdf": 242,
+  "printed": 240,
+  "question": "如何理解让人民生活幸福是“国之大者”？"
+ },
+ {
+  "chapter": 11,
+  "no": 2,
+  "pdf": 242,
+  "printed": 240,
+  "question": "保障和改善民生应重点从哪些方面着手？"
+ },
+ {
+  "chapter": 11,
+  "no": 3,
+  "pdf": 242,
+  "printed": 240,
+  "question": "为什么在推进社会治理现代化过程中要坚持共建共治共享？"
+ },
+ {
+  "chapter": 12,
+  "no": 1,
+  "pdf": 260,
+  "printed": 258,
+  "question": "如何理解“生态兴则文明兴”？"
+ },
+ {
+  "chapter": 12,
+  "no": 2,
+  "pdf": 260,
+  "printed": 258,
+  "question": "怎样加快发展方式绿色转型？"
+ },
+ {
+  "chapter": 12,
+  "no": 3,
+  "pdf": 260,
+  "printed": 258,
+  "question": "中国为全球环境治理作出了哪些重要贡献？"
+ },
+ {
+  "chapter": 13,
+  "no": 1,
+  "pdf": 278,
+  "printed": 276,
+  "question": "如何认识新时代我国国家安全形势的新变化？"
+ },
+ {
+  "chapter": 13,
+  "no": 2,
+  "pdf": 278,
+  "printed": 276,
+  "question": "如何理解总体国家安全观的丰富内涵？"
+ },
+ {
+  "chapter": 13,
+  "no": 3,
+  "pdf": 278,
+  "printed": 276,
+  "question": "为什么说统筹发展和安全是我们党治国理政的一个重大原则？"
+ },
+ {
+  "chapter": 13,
+  "no": 4,
+  "pdf": 278,
+  "printed": 276,
+  "question": "为什么要把维护政治安全放在维护国家安全的首要位置？"
+ },
+ {
+  "chapter": 14,
+  "no": 1,
+  "pdf": 297,
+  "printed": 295,
+  "question": "为什么说“强国必须强军，军强才能国安”？"
+ },
+ {
+  "chapter": 14,
+  "no": 2,
+  "pdf": 297,
+  "printed": 295,
+  "question": "如何理解党在新时代的强军目标？"
+ },
+ {
+  "chapter": 14,
+  "no": 3,
+  "pdf": 297,
+  "printed": 295,
+  "question": "为什么必须坚持党对人民军队的绝对领导？"
+ },
+ {
+  "chapter": 14,
+  "no": 4,
+  "pdf": 297,
+  "printed": 295,
+  "question": "怎样坚持政治建军、改革强军、科技强军、人才强军、依法治军？"
+ },
+ {
+  "chapter": 15,
+  "no": 1,
+  "pdf": 316,
+  "printed": 314,
+  "question": "如何准确把握“一国”和“两制”的关系？"
+ },
+ {
+  "chapter": 15,
+  "no": 2,
+  "pdf": 316,
+  "printed": 314,
+  "question": "如何理解香港、澳门与祖国内地同发展、共繁荣的道路必将越走越宽广？"
+ },
+ {
+  "chapter": 15,
+  "no": 3,
+  "pdf": 316,
+  "printed": 314,
+  "question": "为什么说祖国完全统一一定要实现，也一定能够实现？"
+ },
+ {
+  "chapter": 16,
+  "no": 1,
+  "pdf": 338,
+  "printed": 336,
+  "question": "为什么说当今世界百年未有之大变局加速演进？"
+ },
+ {
+  "chapter": 16,
+  "no": 2,
+  "pdf": 338,
+  "printed": 336,
+  "question": "为什么我国要坚定奉行独立自主的和平外交政策？"
+ },
+ {
+  "chapter": 16,
+  "no": 3,
+  "pdf": 338,
+  "printed": 336,
+  "question": "如何理解构建人类命运共同体是世界各国人民前途所在？"
+ },
+ {
+  "chapter": 16,
+  "no": 4,
+  "pdf": 338,
+  "printed": 336,
+  "question": "如何理解全球发展倡议、全球安全倡议、全球文明倡议？"
+ },
+ {
+  "chapter": 16,
+  "no": 5,
+  "pdf": 338,
+  "printed": 336,
+  "question": "如何坚持真正的多边主义，完善全球治理体系？"
+ },
+ {
+  "chapter": 17,
+  "no": 1,
+  "pdf": 364,
+  "printed": 362,
+  "question": "如何认识全面从严治党的重大意义？"
+ },
+ {
+  "chapter": 17,
+  "no": 2,
+  "pdf": 364,
+  "printed": 362,
+  "question": "为什么要把党的政治建设摆在首位？"
+ },
+ {
+  "chapter": 17,
+  "no": 3,
+  "pdf": 364,
+  "printed": 362,
+  "question": "如何理解一体推进不敢腐、不能腐、不想腐？"
+ },
+ {
+  "chapter": 17,
+  "no": 4,
+  "pdf": 364,
+  "printed": 362,
+  "question": "如何理解以伟大自我革命引领伟大社会革命？"
+ }
+]

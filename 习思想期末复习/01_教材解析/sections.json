@@ -1,0 +1,506 @@
+[
+ {
+  "chapter": 1,
+  "section": 1,
+  "title": "第一节方向决定道路，道路决定命运",
+  "pdf": 17,
+  "printed": 15,
+  "pdf_end": 24,
+  "printed_end": 22
+ },
+ {
+  "chapter": 1,
+  "section": 2,
+  "title": "第二节中国特色社会主义进入新时代",
+  "pdf": 24,
+  "printed": 22,
+  "pdf_end": 31,
+  "printed_end": 29
+ },
+ {
+  "chapter": 1,
+  "section": 3,
+  "title": "第三节新时代坚持和发展中国特色社会主义要一以贯之",
+  "pdf": 31,
+  "printed": 29,
+  "pdf_end": 36,
+  "printed_end": 34
+ },
+ {
+  "chapter": 2,
+  "section": 1,
+  "title": "第一节中华民族近代以来最伟大的梦想",
+  "pdf": 37,
+  "printed": 35,
+  "pdf_end": 43,
+  "printed_end": 41
+ },
+ {
+  "chapter": 2,
+  "section": 2,
+  "title": "第二节中国式现代化是强国建设、民族复兴的唯一正确道路",
+  "pdf": 43,
+  "printed": 41,
+  "pdf_end": 51,
+  "printed_end": 49
+ },
+ {
+  "chapter": 2,
+  "section": 3,
+  "title": "第三节推进中国式现代化行稳致远",
+  "pdf": 51,
+  "printed": 49,
+  "pdf_end": 56,
+  "printed_end": 54
+ },
+ {
+  "chapter": 3,
+  "section": 1,
+  "title": "第一节中国共产党领导是中国特色社会主义最本质的特征",
+  "pdf": 59,
+  "printed": 57,
+  "pdf_end": 65,
+  "printed_end": 63
+ },
+ {
+  "chapter": 3,
+  "section": 2,
+  "title": "第二节坚持党对一切工作的领导",
+  "pdf": 65,
+  "printed": 63,
+  "pdf_end": 70,
+  "printed_end": 68
+ },
+ {
+  "chapter": 3,
+  "section": 3,
+  "title": "第三节健全和完善党的领导制度体系",
+  "pdf": 71,
+  "printed": 69,
+  "pdf_end": 74,
+  "printed_end": 72
+ },
+ {
+  "chapter": 4,
+  "section": 1,
+  "title": "第一节江山就是人民，人民就是江山",
+  "pdf": 76,
+  "printed": 74,
+  "pdf_end": 81,
+  "printed_end": 79
+ },
+ {
+  "chapter": 4,
+  "section": 2,
+  "title": "第二节坚持人民至上",
+  "pdf": 82,
+  "printed": 80,
+  "pdf_end": 85,
+  "printed_end": 83
+ },
+ {
+  "chapter": 4,
+  "section": 3,
+  "title": "第三节全面落实以人民为中心的发展思想",
+  "pdf": 86,
+  "printed": 84,
+  "pdf_end": 91,
+  "printed_end": 89
+ },
+ {
+  "chapter": 5,
+  "section": 1,
+  "title": "第一节改革开放是决定当代中国命运的关键一招",
+  "pdf": 93,
+  "printed": 91,
+  "pdf_end": 99,
+  "printed_end": 97
+ },
+ {
+  "chapter": 5,
+  "section": 2,
+  "title": "第二节统筹推进各领域各方面改革开放",
+  "pdf": 99,
+  "printed": 97,
+  "pdf_end": 107,
+  "printed_end": 105
+ },
+ {
+  "chapter": 5,
+  "section": 3,
+  "title": "第三节将改革开放进行到底",
+  "pdf": 107,
+  "printed": 105,
+  "pdf_end": 112,
+  "printed_end": 110
+ },
+ {
+  "chapter": 6,
+  "section": 1,
+  "title": "第一节完整、准确、全面贯彻新发展理念",
+  "pdf": 115,
+  "printed": 113,
+  "pdf_end": 121,
+  "printed_end": 119
+ },
+ {
+  "chapter": 6,
+  "section": 2,
+  "title": "第二节坚持和完善社会主义基本经济制度",
+  "pdf": 121,
+  "printed": 119,
+  "pdf_end": 127,
+  "printed_end": 125
+ },
+ {
+  "chapter": 6,
+  "section": 3,
+  "title": "第三节加快构建新发展格局",
+  "pdf": 127,
+  "printed": 125,
+  "pdf_end": 131,
+  "printed_end": 129
+ },
+ {
+  "chapter": 6,
+  "section": 4,
+  "title": "第四节建设现代化经济体系",
+  "pdf": 131,
+  "printed": 129,
+  "pdf_end": 136,
+  "printed_end": 134
+ },
+ {
+  "chapter": 7,
+  "section": 1,
+  "title": "第一节全面建设社会主义现代化国家的基础性、战略性支撑",
+  "pdf": 138,
+  "printed": 136,
+  "pdf_end": 142,
+  "printed_end": 140
+ },
+ {
+  "chapter": 7,
+  "section": 2,
+  "title": "第二节加快建设教育强国",
+  "pdf": 142,
+  "printed": 140,
+  "pdf_end": 148,
+  "printed_end": 146
+ },
+ {
+  "chapter": 7,
+  "section": 3,
+  "title": "第三节加快建设科技强国",
+  "pdf": 148,
+  "printed": 146,
+  "pdf_end": 153,
+  "printed_end": 151
+ },
+ {
+  "chapter": 7,
+  "section": 4,
+  "title": "第四节加快建设人才强国",
+  "pdf": 153,
+  "printed": 151,
+  "pdf_end": 158,
+  "printed_end": 156
+ },
+ {
+  "chapter": 8,
+  "section": 1,
+  "title": "第一节坚定中国特色社会主义政治制度自信",
+  "pdf": 159,
+  "printed": 157,
+  "pdf_end": 166,
+  "printed_end": 164
+ },
+ {
+  "chapter": 8,
+  "section": 2,
+  "title": "第二节全过程人民民主是社会主义民主政治的本质属性",
+  "pdf": 166,
+  "printed": 164,
+  "pdf_end": 171,
+  "printed_end": 169
+ },
+ {
+  "chapter": 8,
+  "section": 3,
+  "title": "第三节健全人民当家作主的制度体系",
+  "pdf": 171,
+  "printed": 169,
+  "pdf_end": 176,
+  "printed_end": 174
+ },
+ {
+  "chapter": 8,
+  "section": 4,
+  "title": "第四节巩固和发展新时代爱国统一战线",
+  "pdf": 176,
+  "printed": 174,
+  "pdf_end": 182,
+  "printed_end": 180
+ },
+ {
+  "chapter": 9,
+  "section": 1,
+  "title": "第一节坚持中国特色社会主义法治道路",
+  "pdf": 185,
+  "printed": 183,
+  "pdf_end": 191,
+  "printed_end": 189
+ },
+ {
+  "chapter": 9,
+  "section": 2,
+  "title": "第二节建设中国特色社会主义法治体系",
+  "pdf": 191,
+  "printed": 189,
+  "pdf_end": 196,
+  "printed_end": 194
+ },
+ {
+  "chapter": 9,
+  "section": 3,
+  "title": "第三节加快建设法治中国",
+  "pdf": 196,
+  "printed": 194,
+  "pdf_end": 200,
+  "printed_end": 198
+ },
+ {
+  "chapter": 10,
+  "section": 1,
+  "title": "第一节文化是民族生存和发展的重要力量",
+  "pdf": 203,
+  "printed": 201,
+  "pdf_end": 208,
+  "printed_end": 206
+ },
+ {
+  "chapter": 10,
+  "section": 2,
+  "title": "第二节建设具有强大凝聚力和引领力的社会主义意识形态",
+  "pdf": 208,
+  "printed": 206,
+  "pdf_end": 214,
+  "printed_end": 212
+ },
+ {
+  "chapter": 10,
+  "section": 3,
+  "title": "第三节以社会主义核心价值观引领文化建设",
+  "pdf": 214,
+  "printed": 212,
+  "pdf_end": 219,
+  "printed_end": 217
+ },
+ {
+  "chapter": 10,
+  "section": 4,
+  "title": "第四节铸就社会主义文化新辉煌",
+  "pdf": 219,
+  "printed": 217,
+  "pdf_end": 224,
+  "printed_end": 222
+ },
+ {
+  "chapter": 11,
+  "section": 1,
+  "title": "第一节让人民生活幸福是“国之大者”",
+  "pdf": 226,
+  "printed": 224,
+  "pdf_end": 232,
+  "printed_end": 230
+ },
+ {
+  "chapter": 11,
+  "section": 2,
+  "title": "第二节不断提高人民生活品质",
+  "pdf": 232,
+  "printed": 230,
+  "pdf_end": 237,
+  "printed_end": 235
+ },
+ {
+  "chapter": 11,
+  "section": 3,
+  "title": "第三节在共建共治共享中推进社会治理现代化",
+  "pdf": 237,
+  "printed": 235,
+  "pdf_end": 241,
+  "printed_end": 239
+ },
+ {
+  "chapter": 12,
+  "section": 1,
+  "title": "第一节坚持人与自然和谐共生",
+  "pdf": 244,
+  "printed": 242,
+  "pdf_end": 250,
+  "printed_end": 248
+ },
+ {
+  "chapter": 12,
+  "section": 2,
+  "title": "第二节建设美丽中国",
+  "pdf": 250,
+  "printed": 248,
+  "pdf_end": 255,
+  "printed_end": 253
+ },
+ {
+  "chapter": 12,
+  "section": 3,
+  "title": "第三节共谋全球生态文明建设之路",
+  "pdf": 255,
+  "printed": 253,
+  "pdf_end": 260,
+  "printed_end": 258
+ },
+ {
+  "chapter": 13,
+  "section": 1,
+  "title": "第一节坚持总体国家安全观",
+  "pdf": 262,
+  "printed": 260,
+  "pdf_end": 267,
+  "printed_end": 265
+ },
+ {
+  "chapter": 13,
+  "section": 2,
+  "title": "第二节构建统筹各领域安全的新安全格局",
+  "pdf": 267,
+  "printed": 265,
+  "pdf_end": 273,
+  "printed_end": 271
+ },
+ {
+  "chapter": 13,
+  "section": 3,
+  "title": "第三节开创新时代国家安全工作新局面",
+  "pdf": 273,
+  "printed": 271,
+  "pdf_end": 277,
+  "printed_end": 275
+ },
+ {
+  "chapter": 14,
+  "section": 1,
+  "title": "第一节强国必须强军，军强才能国安",
+  "pdf": 280,
+  "printed": 278,
+  "pdf_end": 283,
+  "printed_end": 281
+ },
+ {
+  "chapter": 14,
+  "section": 2,
+  "title": "第二节实现党在新时代的强军目标",
+  "pdf": 283,
+  "printed": 281,
+  "pdf_end": 288,
+  "printed_end": 286
+ },
+ {
+  "chapter": 14,
+  "section": 3,
+  "title": "第三节加快推进国防和军队现代化",
+  "pdf": 288,
+  "printed": 286,
+  "pdf_end": 296,
+  "printed_end": 294
+ },
+ {
+  "chapter": 15,
+  "section": 1,
+  "title": "第一节全面准确理解和贯彻“一国两制”方针",
+  "pdf": 298,
+  "printed": 296,
+  "pdf_end": 304,
+  "printed_end": 302
+ },
+ {
+  "chapter": 15,
+  "section": 2,
+  "title": "第二节保持香港、澳门长期繁荣稳定",
+  "pdf": 304,
+  "printed": 302,
+  "pdf_end": 310,
+  "printed_end": 308
+ },
+ {
+  "chapter": 15,
+  "section": 3,
+  "title": "第三节推进祖国完全统一",
+  "pdf": 310,
+  "printed": 308,
+  "pdf_end": 315,
+  "printed_end": 313
+ },
+ {
+  "chapter": 16,
+  "section": 1,
+  "title": "第一节新时代中国外交在大变局中开创新局",
+  "pdf": 318,
+  "printed": 316,
+  "pdf_end": 323,
+  "printed_end": 321
+ },
+ {
+  "chapter": 16,
+  "section": 2,
+  "title": "第二节全面推进中国特色大国外交",
+  "pdf": 323,
+  "printed": 321,
+  "pdf_end": 330,
+  "printed_end": 328
+ },
+ {
+  "chapter": 16,
+  "section": 3,
+  "title": "第三节推动构建人类命运共同体",
+  "pdf": 330,
+  "printed": 328,
+  "pdf_end": 337,
+  "printed_end": 335
+ },
+ {
+  "chapter": 17,
+  "section": 1,
+  "title": "第一节全面从严治党是新时代党的建设的鲜明主题",
+  "pdf": 340,
+  "printed": 338,
+  "pdf_end": 346,
+  "printed_end": 344
+ },
+ {
+  "chapter": 17,
+  "section": 2,
+  "title": "第二节以政治建设为统领深入推进党的建设",
+  "pdf": 346,
+  "printed": 344,
+  "pdf_end": 353,
+  "printed_end": 351
+ },
+ {
+  "chapter": 17,
+  "section": 3,
+  "title": "第三节坚定不移推进反腐败斗争",
+  "pdf": 353,
+  "printed": 351,
+  "pdf_end": 358,
+  "printed_end": 356
+ },
+ {
+  "chapter": 17,
+  "section": 4,
+  "title": "第四节建设长期执政的马克思主义政党",
+  "pdf": 358,
+  "printed": 356,
+  "pdf_end": 363,
+  "printed_end": 361
+ }
+]

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
+.env.*
+~$*
+00_原始资料/
+**/OCR*/
+**/分章原文/
+**/pages.json
+*.zip
+*.pem
+*.key
+习思想复习记录_*.json
+模拟?作答_*.md

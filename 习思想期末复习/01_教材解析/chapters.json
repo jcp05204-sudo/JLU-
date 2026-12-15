@@ -1,0 +1,313 @@
+[
+ {
+  "chapter": 0,
+  "title": "导论",
+  "pdf": 3,
+  "printed": 1,
+  "pdf_end": 15,
+  "printed_end": 13,
+  "length": 13
+ },
+ {
+  "chapter": 1,
+  "title": "第一章新时代坚持和发展中国特色社会主义",
+  "pdf": 16,
+  "printed": 14,
+  "pdf_end": 36,
+  "printed_end": 34,
+  "length": 21,
+  "study": [
+   "中国特色社会主义是历史和人民的选择",
+   "中国特色社会主义新时代的科学内涵",
+   "新时代伟大变革及其里程碑意义",
+   "全面贯彻党的基本理论、基本路线、基本方略",
+   "统筹推进“五位一体”总体布局和协调推进“四个全面”战略布局"
+  ],
+  "exercise_count": 4,
+  "summary_pdf": 36
+ },
+ {
+  "chapter": 2,
+  "title": "第二章以中国式现代化全面推进中华民族伟大复兴",
+  "pdf": 37,
+  "printed": 35,
+  "pdf_end": 57,
+  "printed_end": 55,
+  "length": 21,
+  "study": [
+   "中华民族伟大复兴中国梦的内涵",
+   "全面建成小康社会的里程碑意义",
+   "中国式现代化的中国特色、本质要求和重大原则",
+   "推进中国式现代化需要正确处理的重大关系"
+  ],
+  "summary_pdf": 56,
+  "exercise_count": 4
+ },
+ {
+  "chapter": 3,
+  "title": "第三章坚持党的全面领导",
+  "pdf": 58,
+  "printed": 56,
+  "pdf_end": 75,
+  "printed_end": 73,
+  "length": 18,
+  "study": [
+   "中国共产党领导是中国特色社会主义最本质的特征",
+   "党的领导是全面的、系统的、整体的",
+   "维护党中央权威和集中统一领导的重大意义和实践要求",
+   "党的领导制度是我国的根本领导制度"
+  ],
+  "exercise_count": 4,
+  "summary_pdf": 75
+ },
+ {
+  "chapter": 4,
+  "title": "第四章坚持以人民为中心",
+  "pdf": 76,
+  "printed": 74,
+  "pdf_end": 92,
+  "printed_end": 90,
+  "length": 17,
+  "study": [
+   "“江山就是人民，人民就是江山”的深刻内涵",
+   "坚持人民至上的实践要求",
+   "扎实推动全体人民共同富裕的原则和思路"
+  ],
+  "summary_pdf": 91,
+  "exercise_count": 4
+ },
+ {
+  "chapter": 5,
+  "title": "第五章全面深化改革开放",
+  "pdf": 93,
+  "printed": 91,
+  "pdf_end": 113,
+  "printed_end": 111,
+  "length": 21,
+  "study": [
+   "新时代全面深化改革开放是一场深刻革命",
+   "坚持全面深化改革开放的正确方向",
+   "全面深化改革总目标",
+   "全面深化改革开放的正确方法论"
+  ],
+  "summary_pdf": 112,
+  "exercise_count": 4
+ },
+ {
+  "chapter": 6,
+  "title": "第六章推动高质量发展",
+  "pdf": 114,
+  "printed": 112,
+  "pdf_end": 136,
+  "printed_end": 134,
+  "length": 23,
+  "study": [
+   "新发展理念的科学内涵和实践要求",
+   "高质量发展的深刻内涵和重大意义",
+   "坚持和完善社会主义基本经济制度",
+   "构建以国内大循环为主体、国内国际双循环相互促进的新发展格局"
+  ],
+  "exercise_count": 4,
+  "summary_pdf": 136
+ },
+ {
+  "chapter": 7,
+  "title": "第七章社会主义现代化建设的教育、科技、人才战略",
+  "pdf": 137,
+  "printed": 135,
+  "pdf_end": 158,
+  "printed_end": 156,
+  "length": 22,
+  "study": [
+   "教育、科技、人才是全面建设社会主义现代化国家的基础性、战略性支撑",
+   "教育是国之大计、党之大计",
+   "科技自立自强是国家强盛之基、安全之要",
+   "人才是实现民族振兴、赢得国际竞争主动的战略资源"
+  ],
+  "exercise_count": 4,
+  "summary_pdf": 158
+ },
+ {
+  "chapter": 8,
+  "title": "第八章发展全过程人民民主",
+  "pdf": 159,
+  "printed": 157,
+  "pdf_end": 183,
+  "printed_end": 181,
+  "length": 25,
+  "study": [
+   "坚定不移走中国特色社会主义政治发展道路",
+   "全过程人民民主是社会主义民主政治的本质属性",
+   "人民当家作主制度体系的主要内容",
+   "巩固和发展新时代爱国统一战线的重要意义"
+  ],
+  "summary_pdf": 182,
+  "exercise_count": 4
+ },
+ {
+  "chapter": 9,
+  "title": "第九章全面依法治国",
+  "pdf": 184,
+  "printed": 182,
+  "pdf_end": 201,
+  "printed_end": 199,
+  "length": 18,
+  "study": [
+   "全面依法治国的重大意义",
+   "中国特色社会主义法治道路的核心要义和基本原则",
+   "中国特色社会主义法治体系的主要内容",
+   "加快推进法治中国建设的主要任务"
+  ],
+  "exercise_count": 4,
+  "summary_pdf": 201
+ },
+ {
+  "chapter": 10,
+  "title": "第十章建设社会主义文化强国",
+  "pdf": 202,
+  "printed": 200,
+  "pdf_end": 225,
+  "printed_end": 223,
+  "length": 24,
+  "study": [
+   "文化自信是实现中华民族伟大复兴的强大精神力量",
+   "坚持马克思主义在意识形态领域指导地位的根本制度",
+   "培育和践行社会主义核心价值观的基本要求",
+   "中华文明的突出特性"
+  ],
+  "exercise_count": 5,
+  "summary_pdf": 225
+ },
+ {
+  "chapter": 11,
+  "title": "第十一章以保障和改善民生为重点加强社会建设",
+  "pdf": 226,
+  "printed": 224,
+  "pdf_end": 242,
+  "printed_end": 240,
+  "length": 17,
+  "study": [
+   "在发展中增进民生福祉",
+   "提高人民生活品质的主要着力点",
+   "加强和创新社会治理的意义和要求"
+  ],
+  "exercise_count": 3,
+  "summary_pdf": 242
+ },
+ {
+  "chapter": 12,
+  "title": "第十二章建设社会主义生态文明",
+  "pdf": 243,
+  "printed": 241,
+  "pdf_end": 260,
+  "printed_end": 258,
+  "length": 18,
+  "study": [
+   "绿水青山就是金山银山的科学内涵",
+   "建设美丽中国的主要任务",
+   "全球环境治理的中国方案"
+  ],
+  "exercise_count": 3,
+  "summary_pdf": 260
+ },
+ {
+  "chapter": 13,
+  "title": "第十三章维护和塑造国家安全",
+  "pdf": 261,
+  "printed": 259,
+  "pdf_end": 278,
+  "printed_end": 276,
+  "length": 18,
+  "study": [
+   "国家安全是民族复兴的根基",
+   "总体国家安全观的丰富内涵和指导意义",
+   "构建统筹各领域安全的新安全格局",
+   "推进国家安全体系和能力现代化"
+  ],
+  "summary_pdf": 277,
+  "exercise_count": 4
+ },
+ {
+  "chapter": 14,
+  "title": "第十四章建设巩固国防和强大人民军队",
+  "pdf": 279,
+  "printed": 277,
+  "pdf_end": 297,
+  "printed_end": 295,
+  "length": 19,
+  "study": [
+   "建设巩固国防和强大人民军队的重大意义",
+   "党在新时代的强军目标",
+   "坚持党对人民军队绝对领导的根本原则和制度"
+  ],
+  "summary_pdf": 296,
+  "exercise_count": 4
+ },
+ {
+  "chapter": 15,
+  "title": "第十五章坚持“一国两制”和推进祖国完全统一",
+  "pdf": 298,
+  "printed": 296,
+  "pdf_end": 316,
+  "printed_end": 314,
+  "length": 19,
+  "study": [
+   "“一国两制”的科学内涵和重大意义",
+   "新时代“一国两制”在香港、澳门的成功实践",
+   "新时代党解决台湾问题的总体方略"
+  ],
+  "summary_pdf": 315,
+  "exercise_count": 3
+ },
+ {
+  "chapter": 16,
+  "title": "第十六章中国特色大国外交和推动构建人类命运共同体",
+  "pdf": 317,
+  "printed": 315,
+  "pdf_end": 338,
+  "printed_end": 336,
+  "length": 22,
+  "study": [
+   "当今世界正经历百年未有之大变局",
+   "全面推进中国特色大国外交的原则和布局",
+   "推动构建人类命运共同体的丰富内涵和实践成果"
+  ],
+  "exercise_count": 5,
+  "summary_pdf": 338
+ },
+ {
+  "chapter": 17,
+  "title": "第十七章全面从严治党",
+  "pdf": 339,
+  "printed": 337,
+  "pdf_end": 364,
+  "printed_end": 362,
+  "length": 26,
+  "study": [
+   "全面从严治党是新时代党的建设的鲜明主题",
+   "以党的政治建设统领党的建设各项工作",
+   "反腐败斗争取得压倒性胜利并全面巩固",
+   "党的自我革命是跳出历史周期率的第二个答案"
+  ],
+  "summary_pdf": 363,
+  "exercise_count": 4
+ },
+ {
+  "chapter": 18,
+  "title": "结语",
+  "pdf": 365,
+  "printed": 363,
+  "pdf_end": 367,
+  "printed_end": 365,
+  "length": 3
+ },
+ {
+  "chapter": 19,
+  "title": "后记",
+  "pdf": 368,
+  "printed": 366,
+  "pdf_end": 369,
+  "printed_end": 367,
+  "length": 2
+ }
+]
