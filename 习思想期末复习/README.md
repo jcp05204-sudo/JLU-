@@ -2,7 +2,7 @@
 
 按三份学生汇编整理的个人学习资料，包含逐题分析、重点背诵、客观自测、模拟考试和复习计划。公开资料核至 2026 年 12 月 15 日。非学校官方试卷、答案或考试范围。
 
-**[下载全部资料](https://github.com/jcp05204-sudo/JLU-/archive/refs/heads/main.zip)**　·　[网页文件](index.html)　·　[冲刺速记 PDF](08_冲刺资料/13_考前冲刺速记手册.pdf)　·　[复习计划](08_冲刺资料/14_个性化复习计划.md)
+**[下载全部资料](https://github.com/AsyncEchoX/JLU-/archive/refs/heads/main.zip)**　·　[网页文件](index.html)　·　[冲刺速记 PDF](08_冲刺资料/13_考前冲刺速记手册.pdf)　·　[复习计划](08_冲刺资料/14_个性化复习计划.md)
 
 ## 开始复习
 
